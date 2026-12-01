@@ -14,7 +14,7 @@ export const profile = {
   role: { pre: "Computer Engineering Student ·", post: "Microsoft Certified AI Engineer" },
   roleIcon: img("microsoft.svg"),
   email: "zinhmuep@gmail.com",
-  resumeUrl: `${BASE}Zin_Hmue_Paing_Resume.pdf`,
+  resumeUrl: `${BASE}ZinHmuePaing_Resume.pdf`,
   avatar: `${BASE}avatar.svg`,
   socials: {
     linkedin: "https://linkedin.com/in/zinhmuepaing",

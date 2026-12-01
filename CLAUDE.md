@@ -48,7 +48,7 @@ Hosted on **GitHub Pages** with custom domain **https://paing-portfolio.com/**.
 
 ### Assets
 
-Local images live in `public/images/` and are referenced as `` `${import.meta.env.BASE_URL}images/<file>` ``. The site avatar is `public/favicon.svg` (also the hero avatar). Resume: `public/Zin_Hmue_Paing_Resume.pdf`. Keep images small (project screenshots are capped at ~900px wide). Root-level source logos/reference files are gitignored.
+Local images live in `public/images/` and are referenced as `` `${import.meta.env.BASE_URL}images/<file>` ``. The site avatar is `public/favicon.svg` (also the hero avatar). Resume: `public/ZinHmuePaing_Resume.pdf`. Keep images small (project screenshots are capped at ~900px wide). Root-level source logos/reference files are gitignored.
 
 ## TypeScript / JSConfig notes
 

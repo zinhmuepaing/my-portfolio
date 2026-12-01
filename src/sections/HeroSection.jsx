@@ -192,7 +192,7 @@ export default function HeroSection() {
               {label}
             </GlassButton>
           ))}
-          <GlassButton href={profile.resumeUrl}>
+          <GlassButton href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">
             <FileText className="h-3.5 w-3.5" />
             Resume
           </GlassButton>

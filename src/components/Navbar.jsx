@@ -70,7 +70,7 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <GlassButton variant="primary" href={profile.resumeUrl} className="ml-1 hidden sm:inline-flex">
+        <GlassButton variant="primary" href={profile.resumeUrl} target="_blank" rel="noopener noreferrer" className="ml-1 hidden sm:inline-flex">
           Resume
         </GlassButton>
         <button
